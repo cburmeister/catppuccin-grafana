@@ -1,0 +1,20 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/main/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "app",
+  "name": "Catppuccin theme (unofficial)",
+  "id": "cburmeister-catppuccin-app",
+  "preload": true,
+  "info": {
+    "description": "Replaces Grafana's stock Light and Dark themes with Catppuccin flavors. Unofficial.",
+    "author": {
+      "name": "Corey Burmeister"
+    },
+    "keywords": ["theme", "catppuccin"],
+    "version": "0.1.0",
+    "updated": "2026-12-20"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=13.4.0",
+    "plugins": []
+  }
+}

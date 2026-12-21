@@ -1,0 +1,7 @@
+# The demo board. Not needed for the theme.
+apiVersion: 1
+providers:
+  - name: catppuccin-demo
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

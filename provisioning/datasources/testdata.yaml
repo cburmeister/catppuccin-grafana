@@ -1,0 +1,8 @@
+# Sample data for the demo board. Not needed for the theme.
+apiVersion: 1
+datasources:
+  - name: TestData
+    uid: demo-testdata
+    type: grafana-testdata-datasource
+    isDefault: true
+    editable: false

@@ -1,0 +1,414 @@
+{
+  "name": "Catppuccin Frapp\u00e9",
+  "id": "catppuccin_frappe",
+  "colors": {
+    "mode": "dark",
+    "border": {
+      "weak": "#414559",
+      "medium": "#51576d",
+      "strong": "#626880"
+    },
+    "text": {
+      "primary": "#c6d0f5",
+      "secondary": "#a5adce",
+      "disabled": "#949cbb",
+      "link": "#8caaee",
+      "maxContrast": "#c6d0f5"
+    },
+    "primary": {
+      "name": "primary",
+      "main": "#8caaee",
+      "text": "#8caaee",
+      "border": "#8caaee",
+      "contrastText": "#232634"
+    },
+    "secondary": {
+      "name": "secondary",
+      "main": "#414559",
+      "shade": "#51576d",
+      "transparent": "rgba(198, 208, 245, 0.08)",
+      "text": "#c6d0f5",
+      "contrastText": "#c6d0f5",
+      "border": "#626880"
+    },
+    "tertiary": {
+      "name": "tertiary",
+      "main": "#ca9ee6",
+      "text": "#ca9ee6",
+      "border": "#ca9ee6",
+      "contrastText": "#232634"
+    },
+    "accent": {
+      "name": "accent",
+      "main": "#ca9ee6",
+      "text": "#ca9ee6",
+      "border": "#ca9ee6",
+      "contrastText": "#232634"
+    },
+    "info": {
+      "name": "info",
+      "main": "#8caaee",
+      "text": "#8caaee",
+      "border": "#8caaee",
+      "contrastText": "#232634"
+    },
+    "error": {
+      "name": "error",
+      "main": "#e78284",
+      "text": "#e78284",
+      "border": "#e78284",
+      "contrastText": "#232634"
+    },
+    "success": {
+      "name": "success",
+      "main": "#a6d189",
+      "text": "#a6d189",
+      "border": "#a6d189",
+      "contrastText": "#232634"
+    },
+    "warning": {
+      "name": "warning",
+      "main": "#ef9f76",
+      "text": "#ef9f76",
+      "border": "#ef9f76",
+      "contrastText": "#232634"
+    },
+    "background": {
+      "canvas": "#232634",
+      "page": "#303446",
+      "primary": "#303446",
+      "secondary": "#414559",
+      "elevated": "#414559"
+    },
+    "action": {
+      "hover": "rgba(198, 208, 245, 0.16)",
+      "selected": "rgba(198, 208, 245, 0.12)",
+      "selectedBorder": "#ca9ee6",
+      "focus": "rgba(198, 208, 245, 0.16)",
+      "hoverOpacity": 0.08,
+      "disabledText": "#949cbb",
+      "disabledBackground": "rgba(198, 208, 245, 0.04)",
+      "disabledOpacity": 0.38
+    },
+    "gradients": {
+      "brandHorizontal": "linear-gradient(270deg, #ca9ee6 0%, #f4b8e4 100%)",
+      "brandVertical": "linear-gradient(0deg, #ca9ee6 0%, #f4b8e4 100%)",
+      "ai": "linear-gradient(90deg, #ca9ee6, #ef9f76)"
+    },
+    "scrollbar": "#626880",
+    "contrastThreshold": 3,
+    "hoverFactor": 0.03,
+    "tonalOffset": 0.15
+  },
+  "shadows": {
+    "z1": "0px 1px 2px rgba(35, 38, 52, 0.75)",
+    "z2": "0px 4px 8px rgba(35, 38, 52, 0.75)",
+    "z3": "0px 8px 24px rgba(35, 38, 52, 1)"
+  },
+  "visualization": {
+    "hues": [
+      {
+        "name": "red",
+        "shades": [
+          {
+            "name": "super-light-red",
+            "color": "#f2d5cf"
+          },
+          {
+            "name": "light-red",
+            "color": "#eebebe"
+          },
+          {
+            "name": "red",
+            "color": "#e78284"
+          },
+          {
+            "name": "semi-dark-red",
+            "color": "#ea999c"
+          },
+          {
+            "name": "dark-red",
+            "color": "#ea999c"
+          }
+        ]
+      },
+      {
+        "name": "orange",
+        "shades": [
+          {
+            "name": "super-light-orange",
+            "color": "#ef9f76"
+          },
+          {
+            "name": "light-orange",
+            "color": "#ef9f76"
+          },
+          {
+            "name": "orange",
+            "color": "#ef9f76"
+          },
+          {
+            "name": "semi-dark-orange",
+            "color": "#ef9f76"
+          },
+          {
+            "name": "dark-orange",
+            "color": "#ef9f76"
+          }
+        ]
+      },
+      {
+        "name": "yellow",
+        "shades": [
+          {
+            "name": "super-light-yellow",
+            "color": "#e5c890"
+          },
+          {
+            "name": "light-yellow",
+            "color": "#e5c890"
+          },
+          {
+            "name": "yellow",
+            "color": "#e5c890"
+          },
+          {
+            "name": "semi-dark-yellow",
+            "color": "#e5c890"
+          },
+          {
+            "name": "dark-yellow",
+            "color": "#e5c890"
+          }
+        ]
+      },
+      {
+        "name": "green",
+        "shades": [
+          {
+            "name": "super-light-green",
+            "color": "#81c8be"
+          },
+          {
+            "name": "light-green",
+            "color": "#81c8be"
+          },
+          {
+            "name": "green",
+            "color": "#a6d189"
+          },
+          {
+            "name": "semi-dark-green",
+            "color": "#a6d189"
+          },
+          {
+            "name": "dark-green",
+            "color": "#a6d189"
+          }
+        ]
+      },
+      {
+        "name": "blue",
+        "shades": [
+          {
+            "name": "super-light-blue",
+            "color": "#99d1db"
+          },
+          {
+            "name": "light-blue",
+            "color": "#85c1dc"
+          },
+          {
+            "name": "blue",
+            "color": "#8caaee"
+          },
+          {
+            "name": "semi-dark-blue",
+            "color": "#8caaee"
+          },
+          {
+            "name": "dark-blue",
+            "color": "#babbf1"
+          }
+        ]
+      },
+      {
+        "name": "purple",
+        "shades": [
+          {
+            "name": "super-light-purple",
+            "color": "#f4b8e4"
+          },
+          {
+            "name": "light-purple",
+            "color": "#f4b8e4"
+          },
+          {
+            "name": "purple",
+            "color": "#ca9ee6"
+          },
+          {
+            "name": "semi-dark-purple",
+            "color": "#ca9ee6"
+          },
+          {
+            "name": "dark-purple",
+            "color": "#babbf1"
+          }
+        ]
+      }
+    ],
+    "palette": [
+      "#a6d189",
+      "#e5c890",
+      "#8caaee",
+      "#ef9f76",
+      "#e78284",
+      "#ca9ee6",
+      "#81c8be",
+      "#f4b8e4",
+      "#85c1dc",
+      "#ea999c",
+      "#99d1db",
+      "#babbf1",
+      "#eebebe",
+      "#f2d5cf"
+    ]
+  },
+  "components": {
+    "codeEditor": {
+      "keyword": "#ca9ee6",
+      "controlKeyword": "#ca9ee6",
+      "variable": "#c6d0f5",
+      "type": "#e5c890",
+      "function": "#8caaee",
+      "number": "#ef9f76",
+      "string": "#a6d189",
+      "operator": "#99d1db",
+      "regexp": "#f4b8e4",
+      "comment": "#949cbb",
+      "heading": "#8caaee",
+      "link": "#8caaee",
+      "invalid": "#e78284"
+    },
+    "overlay": {
+      "background": "rgba(35, 38, 52, 0.6)"
+    },
+    "textHighlight": {
+      "background": "#e5c890",
+      "text": "#232634"
+    },
+    "table": {
+      "rowHoverBackground": "#414559",
+      "headerBackground": "#292c3c",
+      "border": "#414559",
+      "rowStripedBackground": "#292c3c",
+      "rowSelectedBackground": "#51576d"
+    },
+    "tag": {
+      "colors": [
+        {
+          "background": "#a6d189",
+          "text": "#232634"
+        },
+        {
+          "background": "#e5c890",
+          "text": "#232634"
+        },
+        {
+          "background": "#8caaee",
+          "text": "#232634"
+        },
+        {
+          "background": "#ef9f76",
+          "text": "#232634"
+        },
+        {
+          "background": "#e78284",
+          "text": "#232634"
+        },
+        {
+          "background": "#ca9ee6",
+          "text": "#232634"
+        },
+        {
+          "background": "#81c8be",
+          "text": "#232634"
+        },
+        {
+          "background": "#f4b8e4",
+          "text": "#232634"
+        },
+        {
+          "background": "#85c1dc",
+          "text": "#232634"
+        },
+        {
+          "background": "#ea999c",
+          "text": "#232634"
+        },
+        {
+          "background": "#99d1db",
+          "text": "#232634"
+        },
+        {
+          "background": "#babbf1",
+          "text": "#232634"
+        },
+        {
+          "background": "#eebebe",
+          "text": "#232634"
+        },
+        {
+          "background": "#f2d5cf",
+          "text": "#232634"
+        }
+      ]
+    },
+    "home": {
+      "background": {
+        "fade": "#292c3c",
+        "highlight": "transparent",
+        "right": "rgba(202, 158, 230, 0.3)",
+        "left": "rgba(140, 170, 238, 0.25)"
+      }
+    },
+    "badge": {
+      "blue": {
+        "text": "#8caaee",
+        "background": "rgba(140, 170, 238, 0.15)",
+        "border": "rgba(140, 170, 238, 0.25)"
+      },
+      "red": {
+        "text": "#e78284",
+        "background": "rgba(231, 130, 132, 0.15)",
+        "border": "rgba(231, 130, 132, 0.25)"
+      },
+      "green": {
+        "text": "#a6d189",
+        "background": "rgba(166, 209, 137, 0.15)",
+        "border": "rgba(166, 209, 137, 0.25)"
+      },
+      "orange": {
+        "text": "#ef9f76",
+        "background": "rgba(239, 159, 118, 0.15)",
+        "border": "rgba(239, 159, 118, 0.25)"
+      },
+      "purple": {
+        "text": "#ca9ee6",
+        "background": "rgba(202, 158, 230, 0.15)",
+        "border": "rgba(202, 158, 230, 0.25)"
+      },
+      "darkgrey": {
+        "text": "#949cbb",
+        "background": "rgba(148, 156, 187, 0.15)",
+        "border": "rgba(148, 156, 187, 0.25)"
+      },
+      "brand": {
+        "text": "#232634",
+        "background": "linear-gradient(270deg, #ca9ee6 0%, #f4b8e4 100%)",
+        "border": "transparent"
+      }
+    }
+  }
+}

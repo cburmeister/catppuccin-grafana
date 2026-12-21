@@ -1,0 +1,11 @@
+# Enables the theme plugin and picks the flavor for each of Grafana's two modes.
+#   light: latte
+#   dark:  frappe | macchiato | mocha
+apiVersion: 1
+apps:
+  - type: cburmeister-catppuccin-app
+    org_id: 1
+    disabled: false
+    jsonData:
+      light: latte
+      dark: mocha
