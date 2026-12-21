@@ -49,6 +49,26 @@ jsonData:
 Users keep choosing Light, Dark or System preference as before; they get the
 Catppuccin flavor for that mode.
 
+### With Docker Compose
+
+If your Grafana already runs from a `compose.yaml`, you do not have to change
+that file. Clone this repo, then put the three things in a
+`compose.override.yaml` next to it. Docker Compose merges that file in when it
+exists. Use your own service name and the path to your clone:
+
+```yaml
+services:
+  grafana:
+    environment:
+      GF_PLUGINS_ALLOW_LOADING_UNSIGNED_PLUGINS: cburmeister-catppuccin-app
+      GF_USERS_DEFAULT_THEME: system # follow the light or dark setting of the system
+    volumes:
+      - ~/src/catppuccin-grafana/plugin/cburmeister-catppuccin-app:/var/lib/grafana/plugins/cburmeister-catppuccin-app:ro
+      - ~/src/catppuccin-grafana/provisioning/plugins:/etc/grafana/provisioning/plugins:ro
+```
+
+Then `docker compose up -d`. To go back, delete the file and run it again.
+
 ## How it works, and its limits
 
 Grafana can only use themes compiled into its frontend. There is no setting or
